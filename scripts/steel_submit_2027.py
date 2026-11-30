@@ -67,12 +67,26 @@ async def main():
                 raise RuntimeError("Job title/location changed since verification")
             uploads=page.locator('input[type="file"]')
             if await uploads.count()==0:
-                for name in ["Apply", "Apply Now", "Apply for this job"]:
-                    btn=page.get_by_role("button",name=name,exact=False)
-                    if await btn.count():
-                        await btn.first.click()
-                        break
+                # Ashby has a separate application route; a job landing page can lazy-load the form.
+                await page.goto(JOB_URL.rstrip("/") + "/application", wait_until="domcontentloaded", timeout=65000)
+                await page.wait_for_timeout(4500)
             if await uploads.count()==0:
+                for target in [page.get_by_role("button", name=re.compile(r"apply",re.I)),
+                               page.get_by_role("link", name=re.compile(r"apply",re.I)),
+                               page.get_by_text("Apply", exact=True)]:
+                    if await target.count():
+                        try:
+                            await target.first.click(timeout=4000)
+                            await page.wait_for_timeout(1800)
+                            if await uploads.count():
+                                break
+                        except Exception:
+                            continue
+            if await uploads.count()==0:
+                print("FORM_NAV_DIAGNOSTIC",json.dumps({"url":page.url,
+                       "title":await page.title(),
+                       "body_preview":(await page.locator("body").inner_text())[:800],
+                       "input_count":await page.locator("input").count()},ensure_ascii=False))
                 raise RuntimeError("Resume uploader not available")
             await uploads.first.set_input_files(str(pdf))
             await page.wait_for_timeout(1700)
