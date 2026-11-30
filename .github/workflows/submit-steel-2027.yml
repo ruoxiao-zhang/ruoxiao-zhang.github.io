@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - '.github/workflows/submit-steel-2027.yml'
+      - 'scripts/steel_submit_2027.py'
   workflow_dispatch:
 permissions:
   contents: read
