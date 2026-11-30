@@ -1,9 +1,5 @@
 name: One-Time Steel Summer 2027 Application
 on:
-  push:
-    paths:
-      - '.github/workflows/submit-steel-2027.yml'
-      - 'scripts/steel_submit_2027.py'
   workflow_dispatch:
 permissions:
   contents: read
