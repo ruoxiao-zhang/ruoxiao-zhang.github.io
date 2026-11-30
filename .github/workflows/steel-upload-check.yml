@@ -1,0 +1,24 @@
+name: Check Ashby Resume Upload (No Submission)
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/steel-upload-check.yml'
+      - 'scripts/steel_resume_upload_test.py'
+permissions:
+  contents: read
+jobs:
+  upload-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Test real PDF file attachment (no submit)
+        run: python scripts/steel_resume_upload_test.py
