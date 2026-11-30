@@ -1,0 +1,23 @@
+name: One-Time Steel Summer 2027 Application
+on:
+  push:
+    paths:
+      - '.github/workflows/submit-steel-2027.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  submit-steel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Playwright Chromium
+        run: |
+          python -m pip install playwright==1.56.0
+          python -m playwright install --with-deps chromium
+      - name: Submit user-authorized application ONCE
+        run: python scripts/steel_submit_2027.py
