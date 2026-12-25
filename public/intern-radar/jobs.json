@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:26:12+00:00",
+  "generated_at": "2026-12-25T07:39:48+00:00",
   "term": "Summer 2027",
   "total": 360,
   "method": "Aggregated job leads, not confirmation that applications are open",
@@ -7,7 +7,7 @@
     {
       "name": "Simplify / Pitt CSC",
       "ok": true,
-      "count": 1007,
+      "count": 1013,
       "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
     },
     {
@@ -110,11 +110,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6f44c308fa9377d0",
@@ -134,11 +134,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 21,
+      "age_days": 22,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6be20ed0173c4d39",
@@ -158,11 +158,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e724bcd830809f6c",
@@ -182,11 +182,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f89edc0c4721d568",
@@ -206,11 +206,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 21,
+      "age_days": 22,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d7df3fa3f7b71ccb",
@@ -230,11 +230,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a5cecf4538132e29",
@@ -257,7 +257,31 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "64717cb438af3698",
+      "company": "Guardant Health",
+      "title": "AI/Data Science Intern",
+      "location": "Palo Alto, CA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 85,
+      "why": [
+        "Applied AI",
+        "Math & data",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 1,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-25T07:39:48+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b3c35124a9f7cc7d",
@@ -281,7 +305,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ffea313da0f640db",
@@ -301,11 +325,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1305d7d2e26984cd",
@@ -325,11 +349,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e2bbdfe4dcb89a66",
@@ -349,11 +373,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "cfc8a9e015301c24",
@@ -373,35 +397,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "0f5c3170a730db24",
-      "company": "Royal Bank of Canada",
-      "title": "AI & Data Scientist Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "category": "AI & ML",
-      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 82,
-      "why": [
-        "Applied AI",
-        "Canada co-op friendly",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9c26c2553e824e50",
@@ -421,11 +421,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "920867acd09cb70e",
@@ -445,11 +445,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ed6e4ce5b10c5aff",
@@ -469,11 +469,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e984b846e5f5e255",
@@ -493,11 +493,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "61353fce4127b2bf",
@@ -516,11 +516,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f215868feb0d1e9f",
@@ -540,11 +540,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "afeeb9887c8f1199",
@@ -563,11 +563,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5d4760239adc004b",
@@ -586,11 +586,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e3db5f219a142e2c",
@@ -609,11 +609,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e63884fbfe1e8e94",
@@ -632,11 +632,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "80831ab11655ec89",
@@ -659,7 +659,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c4d818efa368cfe1",
@@ -682,7 +682,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3f75ba7af0c56062",
@@ -702,11 +702,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f53340b5e92d394e",
@@ -726,11 +726,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8c1f472328e53643",
@@ -750,11 +750,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6fc9757b979751c6",
@@ -773,11 +773,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0f6ea651ebe9da8d",
@@ -797,11 +797,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a2aa135a80fb0e75",
@@ -820,11 +820,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ebf53ab444a01913",
@@ -843,11 +843,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "315331ad0702fc56",
@@ -866,11 +866,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "746b3e32e2595d88",
@@ -893,7 +893,30 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "0f5c3170a730db24",
+      "company": "Royal Bank of Canada",
+      "title": "AI & Data Scientist Intern",
+      "location": "Toronto, ON, Canada",
+      "country": "Canada",
+      "category": "AI & ML",
+      "url": "https://rbc.wd3.myworkdayjobs.com/RBCEARLYTALENT1/job/TORONTO-Ontario-Canada/XMLNAME-2027-CFO--Summer-AI---Data-Scientist-Intern--12-Months-_R-0000194718?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 75,
+      "why": [
+        "Applied AI",
+        "Canada co-op friendly"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-18T06:34:52+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "31ea9a42ed9a1185",
@@ -912,11 +935,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ac7ba40029040448",
@@ -935,11 +958,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "adc4598166a27543",
@@ -958,11 +981,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1b7a64a3b709302a",
@@ -981,11 +1004,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "42653b42bc747bcd",
@@ -1004,11 +1027,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8a4b8daf2ae55aaa",
@@ -1027,11 +1050,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b51a2e5782c0c003",
@@ -1050,11 +1073,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0013ffe5f169aad0",
@@ -1073,11 +1096,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "da5151d232f616b4",
@@ -1096,11 +1119,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "704615980bb26680",
@@ -1119,34 +1142,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "0b9d7c2df97acd1d",
-      "company": "CornerStone Partners",
-      "title": "AI and Automation Intern",
-      "location": "Charlottesville, VA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 75,
-      "why": [
-        "Applied AI",
-        "Engineering automation"
-      ],
-      "flags": [],
-      "age_days": 30,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-11-24T10:55:00+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3786077e1def9a0b",
@@ -1169,7 +1169,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f1518e6ff1aeea5e",
@@ -1192,7 +1192,30 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "0b9d7c2df97acd1d",
+      "company": "CornerStone Partners",
+      "title": "AI and Automation Intern",
+      "location": "Charlottesville, VA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://csptest2025.applytojob.com/apply/zkjZABQZka/AI-And-Automation-Intern-Summer-2027?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 75,
+      "why": [
+        "Applied AI",
+        "Engineering automation"
+      ],
+      "flags": [],
+      "age_days": null,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-11-24T10:55:00+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c06c6688e5278d50",
@@ -1215,7 +1238,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2832abb71531b91b",
@@ -1238,7 +1261,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "527896eec0d04d72",
@@ -1261,7 +1284,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "69b9326e40f3eddd",
@@ -1284,7 +1307,53 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "b1e146a6ee32c7b9",
+      "company": "Guardant Health",
+      "title": "Software AI Intern",
+      "location": "Palo Alto, CA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 74,
+      "why": [
+        "Applied AI",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 1,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-25T07:39:48+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "83f7cb64cc19bd16",
+      "company": "Guardant Health",
+      "title": "Software AI Intern",
+      "location": "Palo Alto, CA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 74,
+      "why": [
+        "Applied AI",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 1,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-25T07:39:48+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "805cc4f54b8f6ac1",
@@ -1303,11 +1372,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ac57dbbfdd66f4a2",
@@ -1326,11 +1395,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d4c03af0e1a88c80",
@@ -1349,11 +1418,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2f39f3341217af8c",
@@ -1372,11 +1441,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f021a08909d19efd",
@@ -1395,11 +1464,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1cb0a7467100edbc",
@@ -1418,11 +1487,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "17736e49e8385ad5",
@@ -1441,11 +1510,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bddcdd8f45a810a3",
@@ -1464,11 +1533,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ee21f018bf1ed1bd",
@@ -1487,11 +1556,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ff507a470335ed14",
@@ -1510,11 +1579,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4ddaa4de526f2775",
@@ -1533,11 +1602,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "46b25a679ef5d36e",
@@ -1556,11 +1625,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6b67c047b549aec7",
@@ -1579,126 +1648,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "158d5a4d99818d41",
-      "company": "CareSource",
-      "title": "AI Healthcare Operations Intern",
-      "location": "Remote in USA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 74,
-      "why": [
-        "Applied AI",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "3ab82a72fd51933b",
-      "company": "TerraPower",
-      "title": "AI Developer Intern",
-      "location": "Bellevue, WA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 74,
-      "why": [
-        "Applied AI",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-21T07:15:55+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "84e5cbefe04fae52",
-      "company": "WPS Health Solutions",
-      "title": "Data & AI Governance Analyst Intern",
-      "location": "Madison, WI",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc&utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 74,
-      "why": [
-        "Applied AI",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "5e75a78e52ba31fa",
-      "company": "🔥 Apple",
-      "title": "AI/ML Resident - Human Centered Machine Learning",
-      "location": "Pittsburgh, PA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://jobs.apple.com/en-us/details/200700397?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 74,
-      "why": [
-        "Applied AI",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "3341449388c98798",
-      "company": "🔥 Tesla",
-      "title": "Machine Learning Software Engineer Intern - Information Security",
-      "location": "Bellevue, WA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://www.tesla.com/careers/search/job/293242?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 74,
-      "why": [
-        "Applied AI",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "63499001559a8107",
@@ -1721,7 +1675,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "dbcb80130a19c5d8",
@@ -1740,11 +1694,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8fa91a23bdcf4103",
@@ -1763,11 +1717,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1ca15aec668dc37f",
@@ -1786,11 +1740,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6b7dfec4a7442b43",
@@ -1809,11 +1763,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "efbec73899574ae1",
@@ -1832,11 +1786,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "98c23f022ec92508",
@@ -1855,11 +1809,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "196d4589605c5684",
@@ -1878,11 +1832,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f3b4a8c073009c3d",
@@ -1901,11 +1855,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3318c302f4432786",
@@ -1924,11 +1878,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1fd695a029f6f3e5",
@@ -1947,11 +1901,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "81399dc556f95a81",
@@ -1970,11 +1924,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "cd192dea1025b297",
@@ -1993,11 +1947,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "613690202f42f1e7",
@@ -2016,11 +1970,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0233588146753867",
@@ -2039,11 +1993,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "94b44ce6b991fedb",
@@ -2062,11 +2016,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "45e9c8fc4dd14e16",
@@ -2085,11 +2039,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5230fb71e99983a7",
@@ -2108,11 +2062,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1aa8b7af06c49df3",
@@ -2131,11 +2085,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6a97e045a65101c5",
@@ -2154,11 +2108,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 19,
+      "age_days": 20,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-05T09:03:27+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "37d41929a5d0b330",
@@ -2177,11 +2131,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bfda05752b73f71e",
@@ -2200,11 +2154,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "73e61c5390422acc",
@@ -2223,11 +2177,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "07868885321b1553",
@@ -2246,11 +2200,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0ae8d229ea9f4735",
@@ -2272,7 +2226,30 @@
       "term": "Summer 2027 (title)",
       "status": "employer-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "e60beb04e729e3e9",
+      "company": "Summit Credit Union",
+      "title": "Data Analyst Intern",
+      "location": "Cottage Grove, WI",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 70,
+      "why": [
+        "Math & data",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 0,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-25T07:39:48+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b294177ae24d0582",
@@ -2291,11 +2268,34 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "d17b5e7712ed6091",
+      "company": "Guardant Health",
+      "title": "Performance Analytics Intern",
+      "location": "Palo Alto, CA",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Performance-Analytics-Intern_R-101707-2?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 70,
+      "why": [
+        "Math & data",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 1,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-25T07:39:48+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9ebce1f0072b1482",
@@ -2314,11 +2314,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d6a3be75a64672fa",
@@ -2337,11 +2337,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "cf5a1802cf215368",
@@ -2360,11 +2360,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "425864edb64f1a9a",
@@ -2383,11 +2383,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "225c4c7cf1010528",
@@ -2406,11 +2406,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d6ac1a0f3e44b657",
@@ -2429,11 +2429,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "fe1a9a5ee39d4339",
@@ -2452,11 +2452,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bf9fac9aa6d16737",
@@ -2475,11 +2475,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c2c189efe2dd5185",
@@ -2498,11 +2498,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "642f0b25be968f36",
@@ -2521,11 +2521,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4d422be655d08861",
@@ -2544,11 +2544,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "249e6b2b81386a36",
@@ -2567,11 +2567,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "61c78df1b890402d",
@@ -2590,11 +2590,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "080095848d5e299c",
@@ -2613,11 +2613,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0e1cf114be6e8083",
@@ -2636,11 +2636,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d20668966838e788",
@@ -2659,11 +2659,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "255ac9faa89e0b63",
@@ -2682,11 +2682,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "40a0df8b81194291",
@@ -2705,11 +2705,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1dcc2ab310568ed2",
@@ -2728,11 +2728,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "72b1cb1293e48a74",
@@ -2751,11 +2751,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d8e9badcffa29a42",
@@ -2774,80 +2774,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "2bfac6d73010e84d",
-      "company": "Kontoor Brands",
-      "title": "Data Science Intern - Demand Planning",
-      "location": "Greensboro, NC",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 70,
-      "why": [
-        "Math & data",
-        "New this week"
-      ],
-      "flags": [],
       "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "02bf87ede1ddddad",
-      "company": "Lozier",
-      "title": "Enterprise Analytics Intern",
-      "location": "Omaha, NE",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 70,
-      "why": [
-        "Math & data",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "407fa8b38e01adf3",
-      "company": "Red Bull",
-      "title": "Data Analytics & CRM Intern - Data Analytics & CRM",
-      "location": "Harrison, NJ",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://jobs.smartrecruiters.com/RedBull/744000167524309?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 70,
-      "why": [
-        "Math & data",
-        "New this week"
-      ],
-      "flags": [],
-      "age_days": 7,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bb1f28dd6ac39ee6",
@@ -2866,11 +2797,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "78de928034efcae5",
@@ -2889,11 +2820,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b50cd1cccaed00aa",
@@ -2912,11 +2843,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bf34aa1ad78db6c9",
@@ -2935,11 +2866,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3db53471ad1898b9",
@@ -2962,7 +2893,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2696138a8fff43c9",
@@ -2981,11 +2912,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "98cef35e7b1d6e01",
@@ -3004,11 +2935,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "01ae92f9e2fc38d4",
@@ -3027,11 +2958,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b5e5403729489323",
@@ -3050,11 +2981,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2c9bf97386cacdd0",
@@ -3073,11 +3004,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a560d1ac9551e586",
@@ -3096,11 +3027,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "263b6730041fef52",
@@ -3119,11 +3050,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d4a90549c88d88e3",
@@ -3142,11 +3073,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0d887da396cb7567",
@@ -3165,11 +3096,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f794df59248ed26c",
@@ -3188,11 +3119,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b685c9b6cb6474ef",
@@ -3211,11 +3142,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a3d2f20c4359ac29",
@@ -3234,11 +3165,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5bed1f615a11f52f",
@@ -3257,11 +3188,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7834ca126c7f7512",
@@ -3280,11 +3211,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "890f96372e54d403",
@@ -3303,11 +3234,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0841b6c11a63565c",
@@ -3326,11 +3257,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "87347f9a8acd1ac8",
@@ -3349,11 +3280,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5152872462ac8f98",
@@ -3372,11 +3303,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c6ae283a102d784f",
@@ -3395,11 +3326,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "10d67e9460dadf9e",
@@ -3418,34 +3349,121 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
-      "id": "8ab1e352e79c2fed",
-      "company": "Motorola Solutions",
-      "title": "Android Platform Software Engineer Intern",
-      "location": "Schaumburg, IL / Plantation, FL",
+      "id": "158d5a4d99818d41",
+      "company": "CareSource",
+      "title": "AI Healthcare Operations Intern",
+      "location": "Remote in USA",
       "country": "United States",
-      "category": "Software",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365?utm_source=Simplify&ref=Simplify",
+      "category": "AI & ML",
+      "url": "https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126?utm_source=Simplify&ref=Simplify",
       "source": "Simplify / Pitt CSC",
       "source_type": "community list",
       "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
       "score": 67,
       "why": [
-        "Engineering automation",
-        "New this week"
+        "Applied AI"
       ],
       "flags": [],
-      "age_days": 7,
+      "age_days": 8,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
-      "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "first_seen": "2026-12-17T07:18:02+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "3ab82a72fd51933b",
+      "company": "TerraPower",
+      "title": "AI Developer Intern",
+      "location": "Bellevue, WA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Applied AI"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-21T07:15:55+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "84e5cbefe04fae52",
+      "company": "WPS Health Solutions",
+      "title": "Data & AI Governance Analyst Intern",
+      "location": "Madison, WI",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Applied AI"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-17T07:18:02+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "5e75a78e52ba31fa",
+      "company": "🔥 Apple",
+      "title": "AI/ML Resident - Human Centered Machine Learning",
+      "location": "Pittsburgh, PA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://jobs.apple.com/en-us/details/200700397?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Applied AI"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-17T07:18:02+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "3341449388c98798",
+      "company": "🔥 Tesla",
+      "title": "Machine Learning Software Engineer Intern - Information Security",
+      "location": "Bellevue, WA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://www.tesla.com/careers/search/job/293242?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Applied AI"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-17T07:18:02+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4a7d2bcf84b2aa8e",
@@ -3463,11 +3481,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a57950a386ebc0f8",
@@ -3485,11 +3503,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c78877420af3212e",
@@ -3507,11 +3525,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "94750fbfb01704f0",
@@ -3529,11 +3547,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c79163991dd8f200",
@@ -3551,11 +3569,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "01e22e25bdfe94a7",
@@ -3573,11 +3591,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3d751fa9d7f939a0",
@@ -3596,11 +3614,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4440346bdccb0041",
@@ -3619,11 +3637,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f944ba55b0f3dc10",
@@ -3641,11 +3659,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "88bb7d8a4245cd03",
@@ -3663,11 +3681,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1453604ffea13bf1",
@@ -3685,11 +3703,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "79458cb0ae0e79d0",
@@ -3707,11 +3725,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-12T15:36:20+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "085716becd5a89ae",
@@ -3729,11 +3747,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a21ccccb24d8174b",
@@ -3751,11 +3769,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2501022e899f789a",
@@ -3773,11 +3791,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "fc587cec39ddc6b8",
@@ -3795,11 +3813,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7e3e40a5f78d49a7",
@@ -3817,11 +3835,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b0527daa6dbc0c7b",
@@ -3839,11 +3857,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "15129a13e51d3ee7",
@@ -3861,11 +3879,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a204736fb2797827",
@@ -3883,11 +3901,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2941cafba417cf37",
@@ -3905,11 +3923,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c820f23c34e140f6",
@@ -3927,11 +3945,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "72a162db13b46033",
@@ -3949,11 +3967,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5b70c1b709deaf24",
@@ -3971,11 +3989,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "51be5a00c8eb703d",
@@ -3993,11 +4011,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 19,
+      "age_days": 20,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-05T09:03:27+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b58a2bcf3274f307",
@@ -4015,11 +4033,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 21,
+      "age_days": 22,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f39a4eff5a3ea77c",
@@ -4037,11 +4055,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3ef53ee49e60d888",
@@ -4059,11 +4077,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "71bc2558a96bc9d3",
@@ -4081,11 +4099,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ed348c00234c4ee8",
@@ -4103,11 +4121,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4d7e742db38ac27d",
@@ -4125,11 +4143,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d53e411dcaac6e18",
@@ -4147,11 +4165,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "69e00526cf483ee3",
@@ -4169,11 +4187,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "78dbd7e59c249511",
@@ -4191,11 +4209,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 28,
+      "age_days": 29,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-26T09:31:47+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e53f0020fd56537a",
@@ -4213,20 +4231,20 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 29,
+      "age_days": 30,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
-      "id": "ecb200253e2fb05e",
-      "company": "Camping World",
-      "title": "AI Intern",
-      "location": "Chicago, IL / Lincolnshire, IL",
+      "id": "ae74052c2238b101",
+      "company": "Shield AI",
+      "title": "X-BAT Engineering Avionics Intern",
+      "location": "Dallas, TX",
       "country": "United States",
-      "category": "AI & ML",
-      "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088?utm_source=Simplify&ref=Simplify",
+      "category": "Other Tech",
+      "url": "https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286/application?embed=true&utm_source=Simplify&ref=Simplify",
       "source": "Simplify / Pitt CSC",
       "source_type": "community list",
       "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
@@ -4238,30 +4256,8 @@
       "age_days": 30,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
-      "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "ad5085638b4928bd",
-      "company": "General Dynamics Information Technology",
-      "title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
-      "location": "Bossier City, LA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 67,
-      "why": [
-        "Applied AI"
-      ],
-      "flags": [],
-      "age_days": 30,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "first_seen": "2026-12-25T07:39:48+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "dca65d3a4c54031d",
@@ -4284,7 +4280,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "513f6cc4da5f769a",
@@ -4306,7 +4302,29 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "ecb200253e2fb05e",
+      "company": "Camping World",
+      "title": "AI Intern",
+      "location": "Chicago, IL / Lincolnshire, IL",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://campingworld.wd5.myworkdayjobs.com/en-US/Jobs/job/Lincolnshire-IL/AI-Intern_26_09088?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Applied AI"
+      ],
+      "flags": [],
+      "age_days": null,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-11-28T08:54:51+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2bc8741bdfa6f27f",
@@ -4328,7 +4346,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-23T09:04:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "13dd13a7339e69bc",
@@ -4350,7 +4368,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9d0b19fce7ebc5bb",
@@ -4372,7 +4390,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2e3c1ed5e9657577",
@@ -4394,7 +4412,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "97c70d993dc7b92d",
@@ -4416,7 +4434,29 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "ad5085638b4928bd",
+      "company": "General Dynamics Information Technology",
+      "title": "Artificial Intelligence/Machine Learning Software Development and Engineer Intern",
+      "location": "Bossier City, LA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://gdit.wd5.myworkdayjobs.com/gdit_earlytalent/job/USA-LA-Bossier-City/GDIT-Summer-Internship-Program---Summer-2027-AI-ML-Software-Development-and-Engineering-Internship_RQ233023?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Applied AI"
+      ],
+      "flags": [],
+      "age_days": null,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-04T01:59:24+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "21f170c7ca23bafe",
@@ -4438,7 +4478,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3143cf77fba49637",
@@ -4460,7 +4500,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6d0714a1986a0c9b",
@@ -4482,7 +4522,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4bfa439a9a8a06dc",
@@ -4504,7 +4544,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "088b20435f50ffb4",
@@ -4526,7 +4566,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7f63576b7b94ec5e",
@@ -4548,7 +4588,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "fb934ec4d915cc61",
@@ -4570,7 +4610,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9a11b087ab99403e",
@@ -4592,7 +4632,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "79a6799b793c4e72",
@@ -4614,7 +4654,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6092b4a25cdabdf3",
@@ -4636,7 +4676,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-24T10:55:00+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "58ddd03371828479",
@@ -4658,7 +4698,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bd67b8475d1d3ea5",
@@ -4680,7 +4720,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e924e5df3e426e9e",
@@ -4702,7 +4742,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a80a8faa1a3d828b",
@@ -4724,7 +4764,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "89f837bd446899bd",
@@ -4746,7 +4786,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9f3d5fc4901c0ff3",
@@ -4768,7 +4808,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1f00760c149adf93",
@@ -4790,7 +4830,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1422ea7b29e51484",
@@ -4812,7 +4852,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b2f918f9abd9d4e1",
@@ -4834,7 +4874,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c234f20d1c271630",
@@ -4856,7 +4896,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d10873f4add16ec8",
@@ -4878,7 +4918,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f30fb29232e50833",
@@ -4900,7 +4940,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bda20f3f3ff84761",
@@ -4922,7 +4962,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "498792f491be5566",
@@ -4944,7 +4984,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "41b65746aafe56bc",
@@ -4966,7 +5006,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "77bb96625d740676",
@@ -4988,7 +5028,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "87f0ecc0246a77b0",
@@ -5010,7 +5050,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d79e70357860191a",
@@ -5032,7 +5072,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5144b304b118a1cc",
@@ -5051,11 +5091,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "afb14b77a7df0801",
@@ -5074,11 +5114,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2aae00791930bad1",
@@ -5097,11 +5137,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "05b26b7a2de9bfa0",
@@ -5120,11 +5160,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "451f0000644f3df0",
@@ -5143,11 +5183,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "81bd29929ae66a7e",
@@ -5166,11 +5206,77 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "2bfac6d73010e84d",
+      "company": "Kontoor Brands",
+      "title": "Data Science Intern - Demand Planning",
+      "location": "Greensboro, NC",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://kbi.wd5.myworkdayjobs.com/Kontoor/job/Greensboro-NC/Summer-Intern---Data-Scientist--Demand-Planning_R-20261216-0011?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 63,
+      "why": [
+        "Math & data"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-18T06:34:52+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "02bf87ede1ddddad",
+      "company": "Lozier",
+      "title": "Enterprise Analytics Intern",
+      "location": "Omaha, NE",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://lozier.wd5.myworkdayjobs.com/lozier_careers/job/Omaha-NE/Enterprise-Analytics-Intern--Summer-2027-_JR103420?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 63,
+      "why": [
+        "Math & data"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-18T06:34:52+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "407fa8b38e01adf3",
+      "company": "Red Bull",
+      "title": "Data Analytics & CRM Intern - Data Analytics & CRM",
+      "location": "Harrison, NJ",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://jobs.smartrecruiters.com/RedBull/744000167524309?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 63,
+      "why": [
+        "Math & data"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-17T07:18:02+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "067c7148b6d1db98",
@@ -5188,11 +5294,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ef2804c54fd14b37",
@@ -5210,11 +5316,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "119f1c3f2679ade4",
@@ -5232,11 +5338,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b93a127fd0aae36e",
@@ -5254,11 +5360,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d023e3c8ff481692",
@@ -5276,11 +5382,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e59fcdfa30bbf7b6",
@@ -5298,11 +5404,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ad417ecf13129978",
@@ -5320,11 +5426,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7b07e0ce60957d1a",
@@ -5342,11 +5448,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1b5fe2f8bbf4ccda",
@@ -5364,11 +5470,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-12T15:36:20+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "62775d9f308ea1ef",
@@ -5386,11 +5492,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f5bc1a676b1bdc7f",
@@ -5408,11 +5514,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "94c9165e8d15cd5d",
@@ -5430,33 +5536,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "67ea0bb335ea333f",
-      "company": "Westinghouse Electric Company",
-      "title": "Summer Intern - Reporting & Analytics",
-      "location": "Cranberry Township, PA",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://careers.westinghousenuclear.com/job/Cranberry-Township-Summer-Intern-Reporting-&-Analytics-PA-16066/1457281100/?ats=successfactors&utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 63,
-      "why": [
-        "Math & data"
-      ],
-      "flags": [],
-      "age_days": 14,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "71d5f901d4c3eee1",
@@ -5474,11 +5558,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ec5e3dacf7148db3",
@@ -5496,11 +5580,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "95bf8b3aa08ed56c",
@@ -5518,11 +5602,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "df24047424a714ae",
@@ -5540,11 +5624,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "59b42fa9930151ab",
@@ -5562,11 +5646,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7894b0a3ceeb5200",
@@ -5584,11 +5668,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d9431834ca775748",
@@ -5606,11 +5690,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-07T09:50:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7612bf5137996c34",
@@ -5628,11 +5712,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 19,
+      "age_days": 20,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-05T09:03:27+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d864403318126084",
@@ -5650,11 +5734,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 19,
+      "age_days": 20,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-05T09:03:27+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a3c06c0aa9747327",
@@ -5672,11 +5756,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 20,
+      "age_days": 21,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c333cf8593e309e7",
@@ -5694,11 +5778,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 20,
+      "age_days": 21,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-05T09:03:27+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7bf632060d7fc787",
@@ -5716,11 +5800,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 20,
+      "age_days": 21,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "532cc0ec5ed5d46f",
@@ -5738,11 +5822,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 21,
+      "age_days": 22,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "82d55509bb6fa5f7",
@@ -5760,11 +5844,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b7c485d7e4c65e42",
@@ -5782,11 +5866,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "982e31e010853d72",
@@ -5804,11 +5888,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5282a0acb22668a8",
@@ -5826,11 +5910,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9f457188e8c55800",
@@ -5848,11 +5932,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c8cf0e52c277fb57",
@@ -5870,11 +5954,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ac02fb8baf2b6844",
@@ -5892,11 +5976,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a123e0c193385b70",
@@ -5914,11 +5998,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "128c57f7c7f5c59d",
@@ -5936,11 +6020,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6912400e13004db8",
@@ -5958,11 +6042,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b8296ea0eac03ece",
@@ -5980,11 +6064,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "57cdfc9e22ea1d7e",
@@ -6002,11 +6086,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "98c2bb2e7de5657c",
@@ -6024,11 +6108,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5bddb2c2a3455117",
@@ -6046,11 +6130,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e8399c6fbf7b91d7",
@@ -6068,11 +6152,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6507d0a5c1d17c81",
@@ -6090,11 +6174,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d5f3d3a1a9d8d02c",
@@ -6112,11 +6196,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 28,
+      "age_days": 29,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-26T09:31:47+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2266f6b4410a4ff7",
@@ -6134,33 +6218,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 30,
+      "age_days": null,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "1991cc10b5a2c44d",
-      "company": "Culver's",
-      "title": "Business Analytics Intern",
-      "location": "Prairie du Sac, WI",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79&utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 63,
-      "why": [
-        "Math & data"
-      ],
-      "flags": [],
-      "age_days": 30,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-11-24T10:55:00+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b7c4f749005c93f7",
@@ -6182,7 +6244,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ddd815f121770ec2",
@@ -6204,7 +6266,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e70337fd260fc6bf",
@@ -6226,7 +6288,29 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "1991cc10b5a2c44d",
+      "company": "Culver's",
+      "title": "Business Analytics Intern",
+      "location": "Prairie du Sac, WI",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://recruiting2.ultipro.com/CUL1004CULFS/JobBoard/e532cf53-c07c-4c3b-ba54-03feb99aa4f3/OpportunityDetail?opportunityId=737547cd-aea2-4209-b596-9be908de7f79&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 63,
+      "why": [
+        "Math & data"
+      ],
+      "flags": [],
+      "age_days": null,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-11-24T10:55:00+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a6e4147e4d956895",
@@ -6248,7 +6332,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "35e0a048ea6b7f02",
@@ -6270,7 +6354,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e4d7b1905e42b179",
@@ -6292,7 +6376,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3c933e7fb2e1e709",
@@ -6314,7 +6398,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a022154d449f91f6",
@@ -6336,7 +6420,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3d01b3ccbe3f6682",
@@ -6358,7 +6442,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "22609d63a1e751ea",
@@ -6380,7 +6464,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b27a5e28d6b9c3c7",
@@ -6402,7 +6486,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c2e23e678ac5b8bb",
@@ -6424,7 +6508,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a03cd2b1c6e9da49",
@@ -6446,7 +6530,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "6b05cd720b976640",
@@ -6468,7 +6552,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8ffb8351683f5492",
@@ -6490,7 +6574,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "db74f31c33a16470",
@@ -6512,7 +6596,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3688286362a9e8f3",
@@ -6534,7 +6618,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bba588c64dc337ed",
@@ -6556,7 +6640,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a22cd8d251dc89a8",
@@ -6578,7 +6662,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "86724431286b1be3",
@@ -6600,7 +6684,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8b02178ef7e2c052",
@@ -6622,7 +6706,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bb9c76d443410dc8",
@@ -6644,7 +6728,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a300ad0082e3be8a",
@@ -6666,7 +6750,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "1651fded42d7f2ed",
@@ -6688,7 +6772,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ec2087f471f31435",
@@ -6710,7 +6794,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "911a800f2a6a6bcd",
@@ -6732,7 +6816,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9cafbe26db4eff0d",
@@ -6754,7 +6838,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "32bf84cd938a85e1",
@@ -6776,7 +6860,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "f1bf012fb43a3621",
@@ -6798,7 +6882,29 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-20T06:18:44+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
+    },
+    {
+      "id": "bc5db5d46c908f29",
+      "company": "Tepa",
+      "title": "Environmental Data Analyst Intern",
+      "location": "Denver, CO",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://wd108.myworkdaysite.com/recruiting/tepa/Tepa/job/Denver-CO/Environmental-Data-Analyst-Intern---Summer-2027_R-00274?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 63,
+      "why": [
+        "Math & data"
+      ],
+      "flags": [],
+      "age_days": null,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-25T07:39:48+00:00",
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "005fd77ee8ac944d",
@@ -6820,7 +6926,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ba06e28b93040dcd",
@@ -6842,7 +6948,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-22T07:59:27+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "582c6f648d478f71",
@@ -6864,7 +6970,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-20T06:18:44+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "757848077c0145f6",
@@ -6882,121 +6988,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "90f678a30fc9a790",
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "title": "Quantum Computing Research Intern",
-      "location": "Laurel, MD",
-      "country": "United States",
-      "category": "Quant & Finance",
-      "url": "https://careers.jhuapl.edu/jobs/61483?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 62,
-      "why": [
-        "Math & research"
-      ],
-      "flags": [],
-      "age_days": 9,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "be842f4becd01419",
-      "company": "Nokia",
-      "title": "Quantum Information Research Intern",
-      "location": "New Providence, NJ",
-      "country": "United States",
-      "category": "Quant & Finance",
-      "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42688?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 62,
-      "why": [
-        "Math & research"
-      ],
-      "flags": [],
-      "age_days": 13,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-20T06:18:44+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "bce6770d77b15b87",
-      "company": "Kentucky Farm Bureau",
-      "title": "Business Research Assistant Intern",
-      "location": "Louisville, KY",
-      "country": "United States",
-      "category": "Other Tech",
-      "url": "https://careers-kyfb.icims.com/jobs/2485/job?mobile=true&needsRedirect=false&utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 62,
-      "why": [
-        "Math & research"
-      ],
-      "flags": [],
-      "age_days": 16,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-20T06:18:44+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "91f176f213a5f4c2",
-      "company": "Teza Technologies",
-      "title": "Quantitative Research Intern",
-      "location": "London, UK / Austin, TX / Yerevan, Armenia",
-      "country": "United States",
-      "category": "Quant & Finance",
-      "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8/application?embed=true&utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 62,
-      "why": [
-        "Math & research"
-      ],
-      "flags": [],
-      "age_days": 20,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-21T07:15:55+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
-    },
-    {
-      "id": "d627c69c6ee83547",
-      "company": "🔥 Snap",
-      "title": "Research Intern",
-      "location": "Bellevue, WA",
-      "country": "United States",
-      "category": "Other Tech",
-      "url": "https://wd1.myworkdaysite.com/recruiting/snapchat/snap/job/Bellevue-Washington/Research-Intern---UMAP-2027_R0047689?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 62,
-      "why": [
-        "Math & research"
-      ],
-      "flags": [],
-      "age_days": 20,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-21T07:15:55+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0ee36c601047f1a9",
@@ -7018,11 +7014,11 @@
       "flags": [
         "graduate degree"
       ],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9dc1d1ee17518d3a",
@@ -7040,11 +7036,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "ef7e494848e03893",
@@ -7062,11 +7058,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "51bab63f8816c598",
@@ -7084,11 +7080,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "58c9615637457775",
@@ -7106,11 +7102,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b9e4b75f39c8bdd8",
@@ -7128,11 +7124,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "a05421e78db34748",
@@ -7150,11 +7146,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5e600f5307699c3e",
@@ -7172,11 +7168,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "08ee4c387074c9aa",
@@ -7194,11 +7190,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "c03628ea91af2338",
@@ -7216,11 +7212,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4a89537b07274d80",
@@ -7238,11 +7234,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "328cb0cac25dfad2",
@@ -7260,11 +7256,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "11f44daad950697a",
@@ -7282,11 +7278,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4b10bfde556cae44",
@@ -7304,11 +7300,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "786f06986a25dc4f",
@@ -7326,11 +7322,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "e92a65617afbbcd5",
@@ -7348,11 +7344,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "3891b1ed6802020b",
@@ -7370,11 +7366,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d3d4eae6e487fd4c",
@@ -7392,11 +7388,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "426676de7d9579e5",
@@ -7414,11 +7410,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d8951fb1deaa514e",
@@ -7436,11 +7432,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8c281724b483993c",
@@ -7458,11 +7454,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0092ef25418ddc20",
@@ -7480,11 +7476,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8138fc35e258f9f1",
@@ -7502,11 +7498,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "90b875944d958788",
@@ -7524,11 +7520,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4b0200e0709687ee",
@@ -7546,11 +7542,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "72f79749316d3172",
@@ -7568,11 +7564,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "85809b0636112fd0",
@@ -7590,11 +7586,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4ab083e0cc275706",
@@ -7612,11 +7608,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "50a7051abc03f493",
@@ -7634,11 +7630,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "120596239d3ead05",
@@ -7656,11 +7652,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-21T07:15:55+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2f83d86285146f24",
@@ -7678,11 +7674,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 14,
+      "age_days": 15,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "87e1b9fa04b251ef",
@@ -7700,11 +7696,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "82621eed4b7c287a",
@@ -7722,11 +7718,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 21,
+      "age_days": 22,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "44d78600814a549a",
@@ -7744,11 +7740,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9d5ee7d38cfd23f5",
@@ -7766,11 +7762,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "5f6da7f6f3234593",
@@ -7788,11 +7784,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 23,
+      "age_days": 24,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "9589b60a7d8fbd99",
@@ -7810,11 +7806,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d392f30d04317ccb",
@@ -7832,11 +7828,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2543aa983bf2ddae",
@@ -7854,11 +7850,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "4d530e89ffc59d9f",
@@ -7876,11 +7872,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "86f8b2893593013a",
@@ -7898,11 +7894,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "b71ef409a6205c5d",
@@ -7920,11 +7916,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bb130f145b1b83c0",
@@ -7942,11 +7938,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "d3f83741e9ee92ec",
@@ -7964,11 +7960,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "485310f3bbbe9d50",
@@ -7986,11 +7982,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "48dda0b239754269",
@@ -8008,11 +8004,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "569ba18b44cba496",
@@ -8030,11 +8026,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 27,
+      "age_days": 28,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0694f0fbb9773125",
@@ -8056,7 +8052,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "8705ab846c447e82",
@@ -8078,7 +8074,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "7f48f33746427c6d",
@@ -8100,7 +8096,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "0d8db1512f01db93",
@@ -8122,7 +8118,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "355eb0bf5ce9da35",
@@ -8144,7 +8140,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "bf8a4591857baf9d",
@@ -8166,7 +8162,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     },
     {
       "id": "2d522a99a96ce95e",
@@ -8188,7 +8184,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-20T06:18:44+00:00",
-      "last_seen": "2026-12-24T07:26:12+00:00"
+      "last_seen": "2026-12-25T07:39:48+00:00"
     }
   ]
 }
