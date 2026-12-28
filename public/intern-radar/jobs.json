@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:14:18+00:00",
+  "generated_at": "2026-12-28T08:06:24+00:00",
   "term": "Summer 2027",
   "total": 360,
   "method": "Aggregated job leads, not confirmation that applications are open",
@@ -7,7 +7,7 @@
     {
       "name": "Simplify / Pitt CSC",
       "ok": true,
-      "count": 1207,
+      "count": 1192,
       "url": "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"
     },
     {
@@ -110,11 +110,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f78fa741b79df1c5",
@@ -134,11 +134,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6f44c308fa9377d0",
@@ -158,11 +158,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6be20ed0173c4d39",
@@ -182,11 +182,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3759ba105375cdc4",
@@ -206,11 +206,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e724bcd830809f6c",
@@ -230,11 +230,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f89edc0c4721d568",
@@ -254,11 +254,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a5cecf4538132e29",
@@ -281,7 +281,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d3de3a1429313d20",
@@ -301,11 +301,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "64717cb438af3698",
@@ -325,11 +325,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-25T07:39:48+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b3c35124a9f7cc7d",
@@ -353,7 +353,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "179f3584c5355e51",
@@ -373,11 +373,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9da6fc972695defc",
@@ -397,11 +397,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a4a41c97c9928ecf",
@@ -421,11 +421,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "53db2194f54800f8",
@@ -445,11 +445,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "beab5b6f768428f2",
@@ -469,11 +469,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "339138b64ff3095c",
@@ -493,11 +493,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0fd33147c7854345",
@@ -517,11 +517,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ffea313da0f640db",
@@ -541,11 +541,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "737058b1e0f0e531",
@@ -565,11 +565,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "56963ffc64f5364c",
@@ -589,11 +589,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "20546d01f7b554e6",
@@ -613,11 +613,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1305d7d2e26984cd",
@@ -637,11 +637,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e2bbdfe4dcb89a66",
@@ -661,11 +661,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "176cf23e48b31265",
@@ -685,11 +685,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f727a87849af56c6",
@@ -709,11 +709,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9c26c2553e824e50",
@@ -733,11 +733,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9129750c0bb65faa",
@@ -757,11 +757,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "01268a6d531a7d19",
@@ -781,11 +781,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "920867acd09cb70e",
@@ -805,11 +805,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ed6e4ce5b10c5aff",
@@ -829,11 +829,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "61353fce4127b2bf",
@@ -852,11 +852,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f215868feb0d1e9f",
@@ -876,11 +876,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "afeeb9887c8f1199",
@@ -899,11 +899,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 20,
+      "age_days": 21,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5d4760239adc004b",
@@ -922,11 +922,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 20,
+      "age_days": 21,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e3db5f219a142e2c",
@@ -945,11 +945,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 25,
+      "age_days": 26,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e63884fbfe1e8e94",
@@ -968,11 +968,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 25,
+      "age_days": 26,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3f75ba7af0c56062",
@@ -992,11 +992,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f53340b5e92d394e",
@@ -1016,11 +1016,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6fc9757b979751c6",
@@ -1039,11 +1039,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0f6ea651ebe9da8d",
@@ -1063,11 +1063,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a2aa135a80fb0e75",
@@ -1086,11 +1086,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ebf53ab444a01913",
@@ -1109,11 +1109,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "315331ad0702fc56",
@@ -1132,11 +1132,11 @@
         "Math & research"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "746b3e32e2595d88",
@@ -1159,7 +1159,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "45dc88c20aa1f915",
@@ -1179,11 +1179,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "cfc8a9e015301c24",
@@ -1202,11 +1202,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0f5c3170a730db24",
@@ -1225,11 +1225,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8fb8c9d331bda75b",
@@ -1248,11 +1248,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "31ea9a42ed9a1185",
@@ -1271,11 +1271,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ac7ba40029040448",
@@ -1294,11 +1294,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "adc4598166a27543",
@@ -1317,11 +1317,11 @@
         "Engineering automation"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1b7a64a3b709302a",
@@ -1340,11 +1340,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "42653b42bc747bcd",
@@ -1363,11 +1363,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8a4b8daf2ae55aaa",
@@ -1386,11 +1386,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b51a2e5782c0c003",
@@ -1409,11 +1409,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0013ffe5f169aad0",
@@ -1432,11 +1432,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "da5151d232f616b4",
@@ -1455,11 +1455,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 25,
+      "age_days": 26,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "704615980bb26680",
@@ -1478,11 +1478,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3786077e1def9a0b",
@@ -1505,7 +1505,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f1518e6ff1aeea5e",
@@ -1528,7 +1528,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0b9d7c2df97acd1d",
@@ -1551,7 +1551,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-24T10:55:00+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c06c6688e5278d50",
@@ -1574,7 +1574,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2832abb71531b91b",
@@ -1597,7 +1597,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "527896eec0d04d72",
@@ -1620,7 +1620,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "69b9326e40f3eddd",
@@ -1643,7 +1643,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8747f9271b74dcb3",
@@ -1662,11 +1662,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9b35b7f8d5101da6",
@@ -1685,11 +1685,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2305e174f2da2d91",
@@ -1708,11 +1708,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b19bbf43be21365d",
@@ -1731,11 +1731,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c8c69eea58d6f74a",
@@ -1754,11 +1754,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3ee68b7b06dd33a8",
@@ -1777,11 +1777,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "bef1bbff25b8d534",
@@ -1800,11 +1800,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "422c9e2da54c8fb7",
@@ -1823,11 +1823,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "577ac4b15ed1c9b7",
@@ -1846,11 +1846,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4e1d8610c28fa76c",
@@ -1869,11 +1869,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b1e146a6ee32c7b9",
@@ -1892,11 +1892,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-25T07:39:48+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "83f7cb64cc19bd16",
@@ -1915,11 +1915,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-25T07:39:48+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "805cc4f54b8f6ac1",
@@ -1938,11 +1938,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ac57dbbfdd66f4a2",
@@ -1961,11 +1961,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e11ca7760cc3572c",
@@ -1984,11 +1984,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d4c03af0e1a88c80",
@@ -2007,11 +2007,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2f39f3341217af8c",
@@ -2030,11 +2030,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f021a08909d19efd",
@@ -2053,11 +2053,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1cb0a7467100edbc",
@@ -2076,11 +2076,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "17736e49e8385ad5",
@@ -2099,11 +2099,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "bddcdd8f45a810a3",
@@ -2122,11 +2122,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ee21f018bf1ed1bd",
@@ -2145,11 +2145,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ff507a470335ed14",
@@ -2168,34 +2168,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
-    },
-    {
-      "id": "8ff71a4c28536ecf",
-      "company": "DwyerOmega",
-      "title": "Applied AI Intern",
-      "location": "Remote in USA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 74,
-      "why": [
-        "Applied AI",
-        "New this week"
-      ],
-      "flags": [],
       "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
-      "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "first_seen": "2026-12-22T07:32:45+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "63499001559a8107",
@@ -2218,7 +2195,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e984b846e5f5e255",
@@ -2237,11 +2214,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "dbcb80130a19c5d8",
@@ -2260,11 +2237,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8fa91a23bdcf4103",
@@ -2283,11 +2260,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1ca15aec668dc37f",
@@ -2306,11 +2283,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6b7dfec4a7442b43",
@@ -2329,11 +2306,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "efbec73899574ae1",
@@ -2352,11 +2329,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "98c23f022ec92508",
@@ -2375,11 +2352,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "196d4589605c5684",
@@ -2398,11 +2375,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f3b4a8c073009c3d",
@@ -2421,11 +2398,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3318c302f4432786",
@@ -2444,11 +2421,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1fd695a029f6f3e5",
@@ -2467,11 +2444,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "81399dc556f95a81",
@@ -2490,11 +2467,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "cd192dea1025b297",
@@ -2513,11 +2490,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "613690202f42f1e7",
@@ -2536,11 +2513,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0233588146753867",
@@ -2559,11 +2536,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "94b44ce6b991fedb",
@@ -2582,11 +2559,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "45e9c8fc4dd14e16",
@@ -2605,11 +2582,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5230fb71e99983a7",
@@ -2628,11 +2605,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1aa8b7af06c49df3",
@@ -2651,11 +2628,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6a97e045a65101c5",
@@ -2674,57 +2651,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-05T09:03:27+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
-    },
-    {
-      "id": "37d41929a5d0b330",
-      "company": "Bank of Montreal",
-      "title": "Data Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "category": "Data & Analytics",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 71,
-      "why": [
-        "Math & data",
-        "Canada co-op friendly"
-      ],
-      "flags": [],
-      "age_days": 27,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
-    },
-    {
-      "id": "bfda05752b73f71e",
-      "company": "Bank of Montreal",
-      "title": "Cloud Business & Strategy Analytics Analyst Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "category": "Data & Analytics",
-      "url": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Cloud-Business---Strategy-Analytics-Analyst--Summer-2027--Co-op-Internship----4-Months_R260031621?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 71,
-      "why": [
-        "Math & data",
-        "Canada co-op friendly"
-      ],
-      "flags": [],
-      "age_days": 27,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "07868885321b1553",
@@ -2743,11 +2674,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 29,
+      "age_days": 30,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0ae8d229ea9f4735",
@@ -2769,7 +2700,53 @@
       "term": "Summer 2027 (title)",
       "status": "employer-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
+    },
+    {
+      "id": "c54fef791a1407d3",
+      "company": "Beech-Nut Nutrition Company",
+      "title": "Category and Business Analytics Intern - Sales",
+      "location": "New Jersey / Amsterdam, NY",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=06472eab-d22b-49e9-a347-2042e7031d01&jobId=9201194343403_1&requisitionId=9201194343403_1&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 70,
+      "why": [
+        "Math & data",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 0,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-28T08:06:24+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
+    },
+    {
+      "id": "dbeb672245b52996",
+      "company": "Milwaukee Bucks",
+      "title": "Business Strategy & Analytics Intern",
+      "location": "Milwaukee, WI",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893862164_38&requisitionId=9201893862164_38&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 70,
+      "why": [
+        "Math & data",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 0,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-28T08:06:24+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d883404d2f8952a2",
@@ -2788,11 +2765,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "840f18e308a890b3",
@@ -2811,11 +2788,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ad25af734fef3abc",
@@ -2834,11 +2811,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "45b00c2936e062c2",
@@ -2857,11 +2834,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "dc666ac9b10cbb71",
@@ -2880,11 +2857,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f2b147ba7bbff05d",
@@ -2903,11 +2880,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6543401088150cd7",
@@ -2926,11 +2903,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5e21dc7a3ae58bc3",
@@ -2949,11 +2926,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "efbab0087e69de90",
@@ -2972,11 +2949,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ef04b30b078c9814",
@@ -2995,11 +2972,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "798bcca1dc3e3626",
@@ -3018,11 +2995,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8a2dd918c82f2861",
@@ -3041,11 +3018,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "771fb3746fdc87cf",
@@ -3064,11 +3041,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4356c4684a470bae",
@@ -3087,11 +3064,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "96152e557fd84bc8",
@@ -3110,11 +3087,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "46617a878fcab5b1",
@@ -3133,11 +3110,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f94e763de03aa345",
@@ -3156,11 +3133,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9f016a5fd6940359",
@@ -3179,11 +3156,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "47ecca212e811147",
@@ -3202,11 +3179,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f3c04129c2451a97",
@@ -3225,11 +3202,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "86657c852cccc49d",
@@ -3248,11 +3225,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e60beb04e729e3e9",
@@ -3271,11 +3248,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 2,
+      "age_days": 3,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-25T07:39:48+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b294177ae24d0582",
@@ -3294,11 +3271,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d17b5e7712ed6091",
@@ -3317,11 +3294,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-25T07:39:48+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9ebce1f0072b1482",
@@ -3340,11 +3317,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6c655c4b18ba5910",
@@ -3363,11 +3340,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d6a3be75a64672fa",
@@ -3386,11 +3363,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "cf5a1802cf215368",
@@ -3409,11 +3386,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "425864edb64f1a9a",
@@ -3432,11 +3409,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "225c4c7cf1010528",
@@ -3455,11 +3432,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d6ac1a0f3e44b657",
@@ -3478,11 +3455,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "fe1a9a5ee39d4339",
@@ -3501,11 +3478,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "bf9fac9aa6d16737",
@@ -3524,11 +3501,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c2c189efe2dd5185",
@@ -3547,11 +3524,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "642f0b25be968f36",
@@ -3570,11 +3547,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1eab51f15f24a81f",
@@ -3593,11 +3570,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8c1f472328e53643",
@@ -3616,11 +3593,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "bb1f28dd6ac39ee6",
@@ -3639,11 +3616,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "78de928034efcae5",
@@ -3662,11 +3639,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b50cd1cccaed00aa",
@@ -3685,11 +3662,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "bf34aa1ad78db6c9",
@@ -3708,11 +3685,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3db53471ad1898b9",
@@ -3735,7 +3712,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "70f7fb48e6b8e1c4",
@@ -3754,11 +3731,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "fcba7f5515f0becc",
@@ -3777,11 +3754,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "313c98f3a79a3495",
@@ -3800,11 +3777,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "327bf63551c7ced2",
@@ -3823,11 +3800,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f934c7ee5d113151",
@@ -3846,11 +3823,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "189e1897dea5057a",
@@ -3869,11 +3846,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d268187331212bed",
@@ -3892,11 +3869,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "11df1d38ec0c70b2",
@@ -3915,11 +3892,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f1eb0be5afc88d1e",
@@ -3938,11 +3915,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ea4cea4c2769df3f",
@@ -3961,11 +3938,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "20d9f4b52fb26a13",
@@ -3984,11 +3961,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "31a09f10968a6a3e",
@@ -4007,11 +3984,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1b81fe3d4ff2f08a",
@@ -4030,11 +4007,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "de2f0cb3ddbb7fbf",
@@ -4053,11 +4030,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3b646f064f92c7b1",
@@ -4076,11 +4053,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "7c58b9c375d39c33",
@@ -4099,11 +4076,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a2c5cd83a9193cc0",
@@ -4122,11 +4099,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "319a1d0e2478bdd2",
@@ -4145,11 +4122,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "964aedb6da9f952d",
@@ -4168,11 +4145,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2696138a8fff43c9",
@@ -4191,11 +4168,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "98cef35e7b1d6e01",
@@ -4214,11 +4191,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "01ae92f9e2fc38d4",
@@ -4237,11 +4214,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b5e5403729489323",
@@ -4260,11 +4237,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2c9bf97386cacdd0",
@@ -4283,11 +4260,34 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
+    },
+    {
+      "id": "7f8499d9bb6f706c",
+      "company": "Milwaukee Bucks",
+      "title": "Digital Platforms Developer Intern",
+      "location": "Milwaukee, WI",
+      "country": "United States",
+      "category": "Software",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=035c77cb-5b5c-4e48-b858-605ab1663076&jobId=9201893806172_38&requisitionId=9201893806172_38&utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Engineering automation",
+        "New this week"
+      ],
+      "flags": [],
+      "age_days": 0,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-28T08:06:24+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "cb25653460e1d7b7",
@@ -4306,11 +4306,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6cd4b6ab5e8f0e76",
@@ -4329,11 +4329,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e21da8981c7d6809",
@@ -4352,11 +4352,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6287960cfd8b3296",
@@ -4375,11 +4375,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6c3a1968f93d20f6",
@@ -4398,11 +4398,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2360b6a8c912b689",
@@ -4421,11 +4421,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a1cc710240add1af",
@@ -4444,11 +4444,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "59315aa46bf4343d",
@@ -4467,11 +4467,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4e6be3bdcc2cb9a8",
@@ -4490,11 +4490,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d8dba9f1cb909126",
@@ -4513,11 +4513,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "214353c1df556fb3",
@@ -4536,11 +4536,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "872f7358c4e5c6e9",
@@ -4559,11 +4559,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ecf13bb0d12567f3",
@@ -4582,11 +4582,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "7d561b924b33ea1f",
@@ -4605,11 +4605,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b9729dc59e3dfb03",
@@ -4628,11 +4628,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "cb1aa5d3c9aa27bb",
@@ -4651,11 +4651,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4106139d8832f57b",
@@ -4674,11 +4674,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a4a2bdc4be420471",
@@ -4697,11 +4697,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "eba95318d56264ea",
@@ -4720,11 +4720,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6e4919909fc6828b",
@@ -4743,11 +4743,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0d887da396cb7567",
@@ -4766,11 +4766,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f794df59248ed26c",
@@ -4789,11 +4789,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b685c9b6cb6474ef",
@@ -4812,11 +4812,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a3d2f20c4359ac29",
@@ -4835,11 +4835,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5bed1f615a11f52f",
@@ -4858,11 +4858,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 4,
+      "age_days": 5,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "7834ca126c7f7512",
@@ -4881,11 +4881,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "890f96372e54d403",
@@ -4904,11 +4904,33 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 5,
+      "age_days": 6,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
+    },
+    {
+      "id": "8ff71a4c28536ecf",
+      "company": "DwyerOmega",
+      "title": "Applied AI Intern",
+      "location": "Remote in USA",
+      "country": "United States",
+      "category": "AI & ML",
+      "url": "https://dwyeromega.wd503.myworkdayjobs.com/DwyerOmega/job/Remote---US/Applied-AI-Intern_JR_1030?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 67,
+      "why": [
+        "Applied AI"
+      ],
+      "flags": [],
+      "age_days": 8,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-27T07:14:18+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4ddaa4de526f2775",
@@ -4926,11 +4948,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "46b25a679ef5d36e",
@@ -4948,11 +4970,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6b67c047b549aec7",
@@ -4970,11 +4992,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4d2b930c4fcded07",
@@ -4992,11 +5014,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "158d5a4d99818d41",
@@ -5014,11 +5036,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3ab82a72fd51933b",
@@ -5036,11 +5058,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-21T07:15:55+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "84e5cbefe04fae52",
@@ -5058,11 +5080,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5e75a78e52ba31fa",
@@ -5080,11 +5102,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3341449388c98798",
@@ -5102,11 +5124,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4a7d2bcf84b2aa8e",
@@ -5124,11 +5146,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a57950a386ebc0f8",
@@ -5146,11 +5168,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c78877420af3212e",
@@ -5168,11 +5190,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "94750fbfb01704f0",
@@ -5190,11 +5212,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c79163991dd8f200",
@@ -5212,11 +5234,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "01e22e25bdfe94a7",
@@ -5234,11 +5256,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3d751fa9d7f939a0",
@@ -5257,11 +5279,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4440346bdccb0041",
@@ -5280,11 +5302,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f944ba55b0f3dc10",
@@ -5302,11 +5324,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "88bb7d8a4245cd03",
@@ -5324,11 +5346,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1453604ffea13bf1",
@@ -5346,11 +5368,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "79458cb0ae0e79d0",
@@ -5368,11 +5390,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-12T15:36:20+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "085716becd5a89ae",
@@ -5390,11 +5412,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a21ccccb24d8174b",
@@ -5412,11 +5434,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2501022e899f789a",
@@ -5434,11 +5456,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "fc587cec39ddc6b8",
@@ -5456,11 +5478,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "7e3e40a5f78d49a7",
@@ -5478,11 +5500,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b0527daa6dbc0c7b",
@@ -5500,11 +5522,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "15129a13e51d3ee7",
@@ -5522,11 +5544,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a204736fb2797827",
@@ -5544,11 +5566,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2941cafba417cf37",
@@ -5566,11 +5588,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 19,
+      "age_days": 20,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c820f23c34e140f6",
@@ -5588,11 +5610,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 19,
+      "age_days": 20,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "72a162db13b46033",
@@ -5610,11 +5632,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 19,
+      "age_days": 20,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5b70c1b709deaf24",
@@ -5632,11 +5654,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 20,
+      "age_days": 21,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-08T11:52:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "51be5a00c8eb703d",
@@ -5654,11 +5676,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 22,
+      "age_days": 23,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-05T09:03:27+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b58a2bcf3274f307",
@@ -5676,11 +5698,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 24,
+      "age_days": 25,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f39a4eff5a3ea77c",
@@ -5698,11 +5720,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 25,
+      "age_days": 26,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3ef53ee49e60d888",
@@ -5720,11 +5742,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 25,
+      "age_days": 26,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "71bc2558a96bc9d3",
@@ -5742,11 +5764,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 25,
+      "age_days": 26,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ed348c00234c4ee8",
@@ -5764,11 +5786,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 25,
+      "age_days": 26,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4d7e742db38ac27d",
@@ -5786,11 +5808,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d53e411dcaac6e18",
@@ -5808,11 +5830,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 26,
+      "age_days": 27,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "69e00526cf483ee3",
@@ -5830,11 +5852,11 @@
         "Applied AI"
       ],
       "flags": [],
-      "age_days": 27,
+      "age_days": 28,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "dca65d3a4c54031d",
@@ -5857,7 +5879,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e53f0020fd56537a",
@@ -5879,7 +5901,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "513f6cc4da5f769a",
@@ -5901,7 +5923,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ecb200253e2fb05e",
@@ -5923,7 +5945,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2bc8741bdfa6f27f",
@@ -5945,7 +5967,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-23T09:04:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "13dd13a7339e69bc",
@@ -5967,7 +5989,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9d0b19fce7ebc5bb",
@@ -5989,7 +6011,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2e3c1ed5e9657577",
@@ -6011,7 +6033,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "97c70d993dc7b92d",
@@ -6033,7 +6055,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ad5085638b4928bd",
@@ -6055,29 +6077,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-04T01:59:24+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
-    },
-    {
-      "id": "21f170c7ca23bafe",
-      "company": "General Motors",
-      "title": "AI/ML Engineer Intern - Autonomous Vehicles",
-      "location": "Seattle, WA / Sunnyvale, CA",
-      "country": "United States",
-      "category": "AI & ML",
-      "url": "https://generalmotors.wd5.myworkdayjobs.com/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---AI-ML-Engineer---Autonomous-Vehicles_JR-202623439?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 67,
-      "why": [
-        "Applied AI"
-      ],
-      "flags": [],
-      "age_days": null,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3143cf77fba49637",
@@ -6099,7 +6099,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6d0714a1986a0c9b",
@@ -6121,7 +6121,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4bfa439a9a8a06dc",
@@ -6143,7 +6143,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "088b20435f50ffb4",
@@ -6165,7 +6165,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "7f63576b7b94ec5e",
@@ -6187,7 +6187,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "79a6799b793c4e72",
@@ -6209,7 +6209,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6092b4a25cdabdf3",
@@ -6231,7 +6231,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-24T10:55:00+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "58ddd03371828479",
@@ -6253,7 +6253,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "bd67b8475d1d3ea5",
@@ -6275,7 +6275,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-28T08:54:51+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e924e5df3e426e9e",
@@ -6297,7 +6297,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a80a8faa1a3d828b",
@@ -6319,7 +6319,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "89f837bd446899bd",
@@ -6341,7 +6341,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-02T22:44:05+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ae74052c2238b101",
@@ -6363,7 +6363,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-25T07:39:48+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9f3d5fc4901c0ff3",
@@ -6385,7 +6385,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-01T17:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b2f918f9abd9d4e1",
@@ -6407,7 +6407,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "78dbd7e59c249511",
@@ -6429,7 +6429,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-26T09:31:47+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c234f20d1c271630",
@@ -6451,7 +6451,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d10873f4add16ec8",
@@ -6473,7 +6473,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f30fb29232e50833",
@@ -6495,7 +6495,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "bda20f3f3ff84761",
@@ -6517,7 +6517,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "498792f491be5566",
@@ -6539,7 +6539,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "41b65746aafe56bc",
@@ -6561,7 +6561,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "77bb96625d740676",
@@ -6583,7 +6583,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "87f0ecc0246a77b0",
@@ -6605,7 +6605,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d79e70357860191a",
@@ -6627,7 +6627,7 @@
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-11-21T15:14:25+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ea91188536bed327",
@@ -6646,11 +6646,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "019360c68d2f434e",
@@ -6669,11 +6669,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 0,
+      "age_days": 1,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "825d9c40de75931e",
@@ -6692,11 +6692,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "6ce9d82f170064d0",
@@ -6715,11 +6715,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1f980c9bb96f0bb8",
@@ -6738,11 +6738,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f588633a65df11e8",
@@ -6761,11 +6761,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 1,
+      "age_days": 2,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-26T07:16:13+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5144b304b118a1cc",
@@ -6784,11 +6784,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "afb14b77a7df0801",
@@ -6807,11 +6807,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2aae00791930bad1",
@@ -6830,11 +6830,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 3,
+      "age_days": 4,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-24T07:26:12+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "05b26b7a2de9bfa0",
@@ -6853,11 +6853,11 @@
         "New this week"
       ],
       "flags": [],
-      "age_days": 6,
+      "age_days": 7,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4d422be655d08861",
@@ -6875,11 +6875,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "249e6b2b81386a36",
@@ -6897,11 +6897,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "61c78df1b890402d",
@@ -6919,11 +6919,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "080095848d5e299c",
@@ -6941,33 +6941,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-23T07:14:40+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
-    },
-    {
-      "id": "21e495ff74b44f42",
-      "company": "Central Arizona Project",
-      "title": "Data Science Intern - Water Resources",
-      "location": "Phoenix, AZ",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 63,
-      "why": [
-        "Math & data"
-      ],
-      "flags": [],
-      "age_days": 9,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0e1cf114be6e8083",
@@ -6985,11 +6963,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d20668966838e788",
@@ -7007,11 +6985,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "255ac9faa89e0b63",
@@ -7029,11 +7007,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "40a0df8b81194291",
@@ -7051,11 +7029,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1dcc2ab310568ed2",
@@ -7073,11 +7051,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "72b1cb1293e48a74",
@@ -7095,11 +7073,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d8e9badcffa29a42",
@@ -7117,11 +7095,33 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 9,
+      "age_days": 10,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
+    },
+    {
+      "id": "21e495ff74b44f42",
+      "company": "Central Arizona Project",
+      "title": "Data Science Intern - Water Resources",
+      "location": "Phoenix, AZ",
+      "country": "United States",
+      "category": "Data & Analytics",
+      "url": "https://www.governmentjobs.com/careers/capaz/jobs/5582298-0?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 63,
+      "why": [
+        "Math & data"
+      ],
+      "flags": [],
+      "age_days": 11,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-27T07:14:18+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2bfac6d73010e84d",
@@ -7139,11 +7139,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "02bf87ede1ddddad",
@@ -7161,11 +7161,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-18T06:34:52+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "407fa8b38e01adf3",
@@ -7183,11 +7183,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b41fda970ac0e48e",
@@ -7205,11 +7205,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 10,
+      "age_days": 11,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-27T07:14:18+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "067c7148b6d1db98",
@@ -7227,11 +7227,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ef2804c54fd14b37",
@@ -7249,11 +7249,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-16T12:23:57+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "119f1c3f2679ade4",
@@ -7271,11 +7271,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b93a127fd0aae36e",
@@ -7293,11 +7293,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d023e3c8ff481692",
@@ -7315,11 +7315,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e59fcdfa30bbf7b6",
@@ -7337,11 +7337,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ad417ecf13129978",
@@ -7359,11 +7359,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-22T07:32:45+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "7b07e0ce60957d1a",
@@ -7381,11 +7381,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "1b5fe2f8bbf4ccda",
@@ -7403,11 +7403,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-12T15:36:20+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "62775d9f308ea1ef",
@@ -7425,11 +7425,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "f5bc1a676b1bdc7f",
@@ -7447,11 +7447,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "94c9165e8d15cd5d",
@@ -7469,11 +7469,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "71d5f901d4c3eee1",
@@ -7491,55 +7491,11 @@
         "Math & data"
       ],
       "flags": [],
-      "age_days": 18,
+      "age_days": 19,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-10T15:23:14+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
-    },
-    {
-      "id": "ec5e3dacf7148db3",
-      "company": "EPRI",
-      "title": "Energy Supply Student Internship: Data Analytics and Data Science Intern",
-      "location": "Remote in USA / Charlotte, NC",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209?utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 63,
-      "why": [
-        "Math & data"
-      ],
-      "flags": [],
-      "age_days": 18,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
-    },
-    {
-      "id": "95bf8b3aa08ed56c",
-      "company": "Shamrock Foods Company",
-      "title": "Business Analytics Intern - Commercial Sales",
-      "location": "Phoenix, AZ",
-      "country": "United States",
-      "category": "Data & Analytics",
-      "url": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=0b98575b-143b-4a47-b337-ee3c7a330e07&utm_source=Simplify&ref=Simplify",
-      "source": "Simplify / Pitt CSC",
-      "source_type": "community list",
-      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
-      "score": 63,
-      "why": [
-        "Math & data"
-      ],
-      "flags": [],
-      "age_days": 18,
-      "term": "Summer 2027 (community-listed)",
-      "status": "community-listed",
-      "first_seen": "2026-12-09T12:46:26+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0ee36c601047f1a9",
@@ -7561,11 +7517,11 @@
       "flags": [
         "graduate degree"
       ],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0841b6c11a63565c",
@@ -7583,11 +7539,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "87347f9a8acd1ac8",
@@ -7605,11 +7561,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 8,
+      "age_days": 9,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-19T06:12:15+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "9dc1d1ee17518d3a",
@@ -7627,11 +7583,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "ef7e494848e03893",
@@ -7649,11 +7605,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "51bab63f8816c598",
@@ -7671,11 +7627,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-17T07:18:02+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "58c9615637457775",
@@ -7693,11 +7649,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 11,
+      "age_days": 12,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "b9e4b75f39c8bdd8",
@@ -7715,11 +7671,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 12,
+      "age_days": 13,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "a05421e78db34748",
@@ -7737,11 +7693,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "5e600f5307699c3e",
@@ -7759,11 +7715,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "08ee4c387074c9aa",
@@ -7781,11 +7737,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "c03628ea91af2338",
@@ -7803,11 +7759,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4a89537b07274d80",
@@ -7825,11 +7781,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "328cb0cac25dfad2",
@@ -7847,11 +7803,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "11f44daad950697a",
@@ -7869,11 +7825,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4b10bfde556cae44",
@@ -7891,11 +7847,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "786f06986a25dc4f",
@@ -7913,11 +7869,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "e92a65617afbbcd5",
@@ -7935,11 +7891,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "3891b1ed6802020b",
@@ -7957,11 +7913,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d3d4eae6e487fd4c",
@@ -7979,11 +7935,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "426676de7d9579e5",
@@ -8001,11 +7957,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "d8951fb1deaa514e",
@@ -8023,11 +7979,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8c281724b483993c",
@@ -8045,11 +8001,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "0092ef25418ddc20",
@@ -8067,11 +8023,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "8138fc35e258f9f1",
@@ -8089,11 +8045,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "90b875944d958788",
@@ -8111,11 +8067,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4b0200e0709687ee",
@@ -8133,11 +8089,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-15T20:19:59+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "72f79749316d3172",
@@ -8155,11 +8111,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "85809b0636112fd0",
@@ -8177,11 +8133,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "4ab083e0cc275706",
@@ -8199,11 +8155,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 13,
+      "age_days": 14,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-14T15:39:09+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "50a7051abc03f493",
@@ -8221,11 +8177,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 15,
+      "age_days": 16,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "120596239d3ead05",
@@ -8243,11 +8199,11 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 16,
+      "age_days": 17,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-21T07:15:55+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
     },
     {
       "id": "2f83d86285146f24",
@@ -8265,11 +8221,55 @@
         "Canada co-op friendly"
       ],
       "flags": [],
-      "age_days": 17,
+      "age_days": 18,
       "term": "Summer 2027 (community-listed)",
       "status": "community-listed",
       "first_seen": "2026-12-11T16:24:39+00:00",
-      "last_seen": "2026-12-27T07:14:18+00:00"
+      "last_seen": "2026-12-28T08:06:24+00:00"
+    },
+    {
+      "id": "87e1b9fa04b251ef",
+      "company": "Royal Bank of Canada",
+      "title": "Data Team Co-op",
+      "location": "Vancouver, BC, Canada",
+      "country": "Canada",
+      "category": "Data & Analytics",
+      "url": "https://rbc.wd3.myworkdayjobs.com/ExternalPrivatePostingStudents/job/VANCOUVER-British-Columbia-Canada/XMLNAME-2027-PH-N-Institutional--Summer-Data-Team-Co-Op--4-months-_R-0000194267?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 60,
+      "why": [
+        "Canada co-op friendly"
+      ],
+      "flags": [],
+      "age_days": 21,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-28T08:06:24+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
+    },
+    {
+      "id": "82621eed4b7c287a",
+      "company": "Helcim",
+      "title": "Software Intern",
+      "location": "Calgary, AB, Canada",
+      "country": "Canada",
+      "category": "Software",
+      "url": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314?utm_source=Simplify&ref=Simplify",
+      "source": "Simplify / Pitt CSC",
+      "source_type": "community list",
+      "source_url": "https://github.com/SimplifyJobs/Summer2027-Internships",
+      "score": 60,
+      "why": [
+        "Canada co-op friendly"
+      ],
+      "flags": [],
+      "age_days": 25,
+      "term": "Summer 2027 (community-listed)",
+      "status": "community-listed",
+      "first_seen": "2026-12-28T08:06:24+00:00",
+      "last_seen": "2026-12-28T08:06:24+00:00"
     }
   ]
 }
